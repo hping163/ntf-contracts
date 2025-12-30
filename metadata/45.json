@@ -1,0 +1,15 @@
+{
+  "name": "Vortex #45",
+  "description": "是NFT领域中象征至高专属权与顶级价值的稀缺藏品，以‘主权级’定位定义数字资产的尊享标杆",
+  "image": "https://gateway.pinata.cloud/ipfs/bafybeiamwj4i3pzcbkyduct6fisdeorbtvwubzsiv4ockgdqro2vrv5evi/45.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}
